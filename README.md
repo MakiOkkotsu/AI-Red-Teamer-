@@ -1,4 +1,4 @@
-# HTB AI Red Teamer
+# AI Red Teamer (HTB)
 
 <p align="center">
   <img src="images/banner.svg" alt="AI Red Teamer: break it, understand it, defend it" width="100%">
@@ -26,7 +26,7 @@ By the end of the path, I aim to be able to:
 ## My progress
 
 - [x] Fundamentals of AI
-- [ ] Applications of AI in InfoSec
+- [ ] Applications of AI in InfoSec (96% done)
 - [ ] Introduction to Red Teaming AI
 - [ ] Prompt Injection Attacks
 - [ ] LLM Output Attacks
