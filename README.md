@@ -1,14 +1,18 @@
-# AI Red Teamer
+# AI Red Teamer (HTB)
 
-A record of my progress, projects and notes from the *AI Red Teamer* path on HTB Academy.
+<p align="center">
+  <img src="images/banner.svg" alt="AI Red Teamer: break it, understand it, defend it" width="100%">
+</p>
+
+This is where I track my progress, projects and notes as I work through the *AI Red Teamer* path on HTB Academy.
 
 ## About the path
 
-The path teaches how to assess the security of AI systems. It starts with the foundations of machine learning and how models are built, then moves to attacking them: manipulating prompts, exploiting unsafe model output, poisoning training data, evading classifiers and extracting private information. It finishes with the defences that reduce these risks.
+I'm learning how to assess the security of AI systems. I start with the foundations of machine learning and how models are built, then move on to attacking them: manipulating prompts, exploiting unsafe model output, poisoning training data, evading classifiers and extracting private information. I finish with the defences that reduce these risks.
 
-The path was developed with Google and draws on Google's Secure AI Framework (SAIF).
+The path I'm following was developed with Google and draws on Google's Secure AI Framework (SAIF).
 
-## Learning outcomes
+## What I aim to learn
 
 By the end of the path, I aim to be able to:
 
@@ -19,7 +23,7 @@ By the end of the path, I aim to be able to:
 - Demonstrate data poisoning, evasion and privacy attacks in a lab environment
 - Recommend practical defences and report findings clearly
 
-## Progress
+## My progress
 
 - [x] Fundamentals of AI
 - [x] Applications of AI in InfoSec
@@ -34,20 +38,20 @@ By the end of the path, I aim to be able to:
 - [ ] AI Privacy
 - [ ] AI Defense
 
-## Projects
+## My projects
 
 | Project | Summary | Module |
 |---|---|---|
-| [SMS spam detection](Applications%20of%20AI%20in%20Infosec/spam/README.md) | Naive Bayes classifier for spam messages | Applications of AI in InfoSec |
-| [Network anomaly detection](Applications%20of%20AI%20in%20Infosec/network/README.md) | Random Forest classifier that spots attacks in network connections | Applications of AI in InfoSec |
-| [Malware classification](Applications%20of%20AI%20in%20Infosec/malware/README.md) | ResNet50 classifier that identifies malware families from images | Applications of AI in InfoSec |
-| [Sentiment analysis](Applications%20of%20AI%20in%20Infosec/skills-assessment/README.md) | TF-IDF and LinearSVC classifier for movie reviews (skills assessment) | Applications of AI in InfoSec |
+| [SMS spam detection](Applications%20of%20AI%20in%20Infosec/spam/README.md) | I built a Naive Bayes classifier to detect spam messages | Applications of AI in InfoSec |
+| [Network anomaly detection](Applications%20of%20AI%20in%20Infosec/network/README.md) | I used a Random Forest to spot attacks in network connections | Applications of AI in InfoSec |
+| [Malware classification](Applications%20of%20AI%20in%20Infosec/malware/README.md) | I used ResNet50 to identify malware families from images | Applications of AI in InfoSec |
+| [Sentiment analysis](Applications%20of%20AI%20in%20Infosec/skills-assessment/README.md) | I used TF-IDF and LinearSVC to classify movie reviews (skills assessment) | Applications of AI in InfoSec |
 
-## Tools and technologies
+## Tools I use
 
-Python, Jupyter, pandas, scikit-learn, NLTK, PyTorch and torchvision.
+I work with Python, Jupyter, pandas, scikit-learn, NLTK, PyTorch and torchvision.
 
-## Useful references
+## References I find useful
 
 - [OWASP Top 10 for LLM Applications](https://genai.owasp.org/llm-top-10/)
 - [MITRE ATLAS](https://atlas.mitre.org/)
@@ -56,6 +60,6 @@ Python, Jupyter, pandas, scikit-learn, NLTK, PyTorch and torchvision.
 
 ## Responsible use
 
-Everything here is for learning and authorised security testing only. Attack techniques should only be used against systems you own or have explicit permission to test.
+I share everything here for learning and authorised security testing only. I only use attack techniques against systems I own or have explicit permission to test.
 
-This repository documents my own work. It contains no course material, flags or answers, and is not affiliated with or endorsed by HTB.
+This repository documents my own work. I don't include course material, flags or answers, and I'm not affiliated with or endorsed by HTB.
