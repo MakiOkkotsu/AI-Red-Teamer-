@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+nltk
+joblib
+requests
+jupyterlab
+torch
+torchvision
+split-folders

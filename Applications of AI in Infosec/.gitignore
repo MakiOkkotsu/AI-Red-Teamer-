@@ -1,0 +1,15 @@
+# Trained models
+*.joblib
+*.pth
+
+# Datasets
+sms_spam_collection/
+*.zip
+KDD+.txt
+malimg_paper_dataset_imgs/
+newdata/
+*.json
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
