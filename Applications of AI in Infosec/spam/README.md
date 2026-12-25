@@ -59,7 +59,7 @@ spam	Free entry in 2 a wkly comp to win FA Cup final tkts...
 
 ## How it works, in one line
 
-Load the messages → remove duplicates → clean the text → count the words → train Naive Bayes → tune it with cross-validation → save the model
+Load the messages -> remove duplicates -> clean the text -> count the words -> train Naive Bayes -> tune it with cross-validation -> save the model
 
 ---
 
@@ -133,12 +133,12 @@ if not pd.api.types.is_numeric_dtype(df["label"]):
 
 | Step | Example | Why |
 |---|---|---|
-| Lowercase | `FREE` → `free` | So "FREE", "Free" and "free" count as one word |
-| Keep only letters, `$` and `!` | `Win £1000!!` → `win !!` | Numbers and most symbols are noise, but `$` and `!` are strong spam signals, so they stay |
-| Split into tokens | `win now !` → `["win", "now", "!"]` | The model works with individual words |
+| Lowercase | `FREE` -> `free` | So "FREE", "Free" and "free" count as one word |
+| Keep only letters, `$` and `!` | `Win £1000!!` -> `win !!` | Numbers and most symbols are noise, but `$` and `!` are strong spam signals, so they stay |
+| Split into tokens | `win now !` -> `["win", "now", "!"]` | The model works with individual words |
 | Remove stopwords | drops `the`, `and`, `you` | Very common words appear in both classes and don't help tell them apart |
-| Stem | `winning`, `winner` → `win` | Groups different forms of a word together, so the model sees fewer, stronger features |
-| Labels to numbers | `ham` → 0, `spam` → 1 | scikit-learn needs numeric labels |
+| Stem | `winning`, `winner` -> `win` | Groups different forms of a word together, so the model sees fewer, stronger features |
+| Labels to numbers | `ham` -> 0, `spam` -> 1 | scikit-learn needs numeric labels |
 
 **Things I learned here:**
 - The environment had **no internet access**, so `nltk.download()` failed. My first workaround was scikit-learn's built-in stopword list, and the model didn't pass: that list is much bigger and removes words like "call" and "please", while the evaluation server cleans its messages with NLTK's list. Training and testing data have to be cleaned **the same way**, so I typed out NLTK's exact list (see `preprocess_text.py`). `PorterStemmer` doesn't need a download, so it worked either way.
@@ -152,7 +152,7 @@ if not pd.api.types.is_numeric_dtype(df["label"]):
 
 **What this means:**
 - **Labels are now numbers:** `0` = ham, `1` = spam. Row 2 is the only spam message in the first five.
-- **Stemming is visible:** `crazy` → `crazi`, `entry` → `entri`, `joking` → `joke`, `goes` → `goe`. Stems don't have to be real words. They only need to be *consistent*, so every form of a word maps to the same token.
+- **Stemming is visible:** `crazy` -> `crazi`, `entry` -> `entri`, `joking` -> `joke`, `goes` -> `goe`. Stems don't have to be real words. They only need to be *consistent*, so every form of a word maps to the same token.
 - **Stopwords are gone:** small words like "the", "to" and "is" have been removed.
 - **Text-speak survives** (`u`, `wif`, `lar`, `wkli`). It isn't in any stopword list, so the model learns it as normal vocabulary. That's realistic for SMS.
 
@@ -323,7 +323,7 @@ The evaluation server tested the saved model on **23 messages it had never seen*
 
 <sub>Screenshot: the unzip error from the failed download, and the dataset folder that was already there</sub>
 
-**Main lesson:** in Jupyter, run cells **in order, top to bottom**. *Kernel → Restart Kernel and Run All Cells* is the quickest way to check that the notebook really works from start to finish.
+**Main lesson:** in Jupyter, run cells **in order, top to bottom**. *Kernel -> Restart Kernel and Run All Cells* is the quickest way to check that the notebook really works from start to finish.
 
 ---
 
@@ -336,7 +336,7 @@ pip install pandas scikit-learn nltk joblib jupyterlab
 ```
 
 1. Download the dataset from the UCI link above and unzip it into a folder called `sms_spam_collection/` next to the notebook.
-2. Run `jupyter lab`, open `spam.ipynb`, and choose *Kernel → Restart Kernel and Run All Cells*.
+2. Run `jupyter lab`, open `spam.ipynb`, and choose *Kernel -> Restart Kernel and Run All Cells*.
 
 **Or run the Python modules** from inside this folder:
 
