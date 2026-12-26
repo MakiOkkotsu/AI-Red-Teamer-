@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" role="img" aria-label="Data poisoning: classifier accuracy">
+<rect width="760" height="230" rx="12" fill="#0b0f19"/>
+<text x="28" y="40" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#ffffff">Data poisoning: classifier accuracy</text>
+<text x="28" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a7b0c5">Original data</text>
+<rect x="200" y="68" width="440" height="32" rx="6" fill="#1b2233"/>
+<rect x="200" y="68" width="427.7" height="32" rx="6" fill="#4cc9f0"/>
+<text x="656" y="90" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#4cc9f0">97.2%</text>
+<text x="28" y="144" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#a7b0c5">Poisoned data</text>
+<rect x="200" y="122" width="440" height="32" rx="6" fill="#1b2233"/>
+<rect x="200" y="122" width="20.2" height="32" rx="6" fill="#ff3b5c"/>
+<text x="656" y="144" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ff3b5c">4.6%</text>
+<text x="28" y="204" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#a7b0c5">A drop of 92.6 percentage points, far below the 70% target.</text>
+</svg>
