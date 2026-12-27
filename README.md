@@ -38,6 +38,38 @@ By the end of the path, I aim to be able to:
 - [ ] AI Privacy
 - [ ] AI Defense
 
+## AI security risks (SAIF)
+
+Google's Secure AI Framework (SAIF) lists the security risks that AI applications face. Many overlap with the OWASP Top 10 lists for machine learning and LLMs. Here is how I understand them.
+
+| Area | Risk | In my words |
+|---|---|---|
+| Data | Data Poisoning | Someone plants bad data in the training set to weaken the model or hide a backdoor |
+| Data | Unauthorized Training Data | The model learns from data it had no right to use |
+| Data | Excessive Data Handling | More data is collected or kept than the privacy policy allows |
+| Model | Model Source Tampering | The model's code or weights are altered |
+| Model | Model Exfiltration | The model itself is stolen |
+| Model | Model Reverse Engineering | The model is copied by studying its inputs and outputs |
+| Infrastructure | Model Deployment Tampering | The parts used to deploy the model are altered |
+| Infrastructure | Denial of ML Service | Costly inputs use up resources and disrupt the service |
+| Application | Insecure Integrated Component | A flaw in a plugin or other connected software is exploited |
+| Application | Prompt Injection | Crafted input, sent directly or hidden in content, changes what the model does |
+| Application | Model Evasion | Small changes to an input cause a wrong result |
+| Application | Sensitive Data Disclosure | The model is tricked into revealing sensitive information it can access |
+| Application | Inferred Sensitive Data | The model works out sensitive information it was never given access to |
+| Application | Insecure Model Output | Output is used without checks, which can lead to injection attacks |
+| Application | Rogue Actions | A model with too much access is used to cause harm |
+
+### SAIF controls
+
+A control is a way to reduce a risk. SAIF links each control to the risks it covers and says who puts it in place: the **model creator**, who builds the model, or the **model consumer**, who uses it in an application.
+
+| Control | What it does | Risks it covers | Who |
+|---|---|---|---|
+| Input validation and sanitisation | Spots malicious requests, then blocks or restricts them | Prompt injection | Creator and consumer |
+| Output validation and sanitisation | Checks model output before the application uses it | Prompt injection, rogue actions, sensitive and inferred data disclosure | Creator and consumer |
+| Adversarial training and testing | Trains and tests the model with hostile inputs | Evasion, prompt injection, sensitive and inferred data disclosure, insecure output | Creator and consumer |
+
 ## My projects
 
 | Project | Summary | Module |
