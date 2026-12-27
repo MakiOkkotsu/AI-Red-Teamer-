@@ -2,7 +2,7 @@
 
 A text-classification project that predicts whether a movie review is **positive** or **negative**, using the IMDB reviews dataset and scikit-learn.
 
-This was the skills assessment for the *Applications of AI in InfoSec* module on Hack The Box Academy: the one part with no follow-along code, where I had to build, tune and submit a model on my own.
+This was the skills assessment for the *Applications of AI in InfoSec* module on HTB Academy: the one part with no follow-along code, where I had to build, tune and submit a model on my own.
 
 > **Note:** This repo documents my own code and what I learned. It doesn't contain course material, flags or answers.
 
@@ -17,11 +17,14 @@ See [the note on the server score](#a-note-on-the-100) before comparing the two.
 
 ---
 
+**Full write-up:** [assessment report](report.md)
+
+---
+
 ## Contents
 
 | File | What it is |
 |---|---|
-| `skills.ipynb` | The Jupyter notebook I worked in |
 | `load_data.py` | Loads the reviews, removes duplicates and makes sure labels are 0/1 |
 | `preprocess_text.py` | An extra text-cleaning step, not used in the final model |
 | `evaluate_model.py` | Prints accuracy, F1 and the classification report |
@@ -207,10 +210,8 @@ conda activate ai
 pip install pandas scikit-learn joblib jupyterlab
 ```
 
-1. Place `test.json` next to the notebook.
-2. Run `jupyter lab`, open `skills.ipynb`, and choose *Kernel -> Restart Kernel and Run All Cells*.
-
-**Or run the Python modules** from inside this folder:
+1. Place `test.json` in this folder.
+2. Run the Python modules from inside this folder:
 
 ```bash
 python training_model.py      # trains, evaluates, saves skills_assessment.joblib
@@ -221,5 +222,5 @@ python upload_model.py skills_assessment.joblib http://<TARGET_IP>:<PORT>/api/up
 
 ## Acknowledgements
 
-- Hack The Box Academy, *Applications of AI in InfoSec* module, for the learning path
+- HTB Academy, *Applications of AI in InfoSec* module, for the learning path
 - Maas et al. (2011) — Large Movie Review Dataset, Stanford AI Lab

@@ -1,6 +1,6 @@
 # Applications of AI in InfoSec: my projects
 
-Machine-learning projects I built while working through the *Applications of AI in InfoSec* module on Hack The Box Academy. Each one applies ML to a different security problem.
+Machine-learning projects I built while working through the *Applications of AI in InfoSec* module on HTB Academy. Each one applies ML to a different security problem.
 
 | Project | Problem | Data | Model | Result |
 |---|---|---|---|---|

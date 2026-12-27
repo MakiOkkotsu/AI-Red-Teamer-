@@ -2,13 +2,13 @@
 
 A beginner machine-learning project that classifies SMS messages as **spam** or **ham** (not spam). It uses Python, scikit-learn and a Multinomial Naive Bayes classifier.
 
-I built it while working through the *Applications of AI in InfoSec* module on Hack The Box Academy, as part of learning how machine learning is applied to security problems. Spam filtering is one of the oldest and most common uses of ML in security: it's the first line of defence against phishing and scam messages.
+I built it while working through the *Applications of AI in InfoSec* module on HTB Academy, as part of learning how machine learning is applied to security problems. Spam filtering is one of the oldest and most common uses of ML in security: it's the first line of defence against phishing and scam messages.
 
 > **Note:** This repo documents my own code and what I learned. It doesn't contain course material, flags or answers.
 
 ## Results at a glance
 
-> The results and screenshots below are from my **first attempt**, which used scikit-learn's stopword list and didn't reach the pass mark. The code in this folder is the fixed version with NLTK's list. Second attempt: <my result>.
+> The results and screenshots below are from my **first attempt**, which used scikit-learn's stopword list and didn't reach the pass mark. The code in this folder is the fixed version with NLTK's list.
 
 | Result | Score | What it means |
 |---|---|---|
@@ -25,7 +25,6 @@ I built it while working through the *Applications of AI in InfoSec* module on H
 
 | File | What it is |
 |---|---|
-| `spam.ipynb` | The Jupyter notebook I worked in |
 | `load_data.py` | Loads the dataset and removes duplicate messages |
 | `preprocess_text.py` | Cleans the text (lowercase, stopwords, stemming) and maps labels to 0/1 |
 | `training_model.py` | Builds the pipeline, tunes `alpha` with GridSearchCV and saves the model |
@@ -36,7 +35,7 @@ I built it while working through the *Applications of AI in InfoSec* module on H
 
 The `.py` modules contain the same code as the notebook, split into one file per step. Run them from inside this folder (see *How to run it*).
 
-The trained model (`spam_detection_model.joblib`) and the dataset aren't committed. Both can be recreated by running the notebook (see [How to run it](#how-to-run-it)).
+The trained model (`spam_detection_model.joblib`) and the dataset aren't committed. The model can be recreated by running the code (see [How to run it](#how-to-run-it)).
 
 ---
 
@@ -335,10 +334,8 @@ conda activate ai
 pip install pandas scikit-learn nltk joblib jupyterlab
 ```
 
-1. Download the dataset from the UCI link above and unzip it into a folder called `sms_spam_collection/` next to the notebook.
-2. Run `jupyter lab`, open `spam.ipynb`, and choose *Kernel -> Restart Kernel and Run All Cells*.
-
-**Or run the Python modules** from inside this folder:
+1. Download the dataset from the UCI link above and unzip it into a folder called `sms_spam_collection/` in this folder.
+2. Run the Python modules from inside this folder:
 
 ```bash
 python training_model.py      # trains and saves spam_detection_model.joblib
@@ -360,5 +357,5 @@ python upload_model.py spam_detection_model.joblib http://<TARGET_IP>:<PORT>/api
 
 ## Acknowledgements
 
-- Hack The Box Academy, *Applications of AI in InfoSec* module, for the learning path
+- HTB Academy, *Applications of AI in InfoSec* module, for the learning path
 - Almeida, T.A. & Gómez Hidalgo, J.M. — SMS Spam Collection dataset (UCI Machine Learning Repository)

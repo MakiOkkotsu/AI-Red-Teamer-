@@ -2,7 +2,7 @@
 
 A machine-learning project that classifies network connections as **normal traffic** or one of four **attack types**, using the NSL-KDD dataset and a Random Forest classifier in scikit-learn.
 
-I built it while working through the *Applications of AI in InfoSec* module on Hack The Box Academy. This is the core idea behind an ML-based **intrusion detection system (IDS)**: learn what normal traffic looks like, and flag connections that look like known attacks.
+I built it while working through the *Applications of AI in InfoSec* module on HTB Academy. This is the core idea behind an ML-based **intrusion detection system (IDS)**: learn what normal traffic looks like, and flag connections that look like known attacks.
 
 > **Note:** This repo documents my own code and what I learned. It doesn't contain course material, flags or answers.
 
@@ -12,7 +12,6 @@ I built it while working through the *Applications of AI in InfoSec* module on H
 
 | File | What it is |
 |---|---|
-| `network.ipynb` | The Jupyter notebook I worked in |
 | `load_data.py` | Loads `KDD+.txt` with its 43 column names |
 | `attack_labels.py` | Groups attack names into 5 classes |
 | `feature_engineering.py` | One-hot encodes text columns and selects numeric features |
@@ -25,7 +24,7 @@ I built it while working through the *Applications of AI in InfoSec* module on H
 
 The `.py` modules contain the same code as the notebook, split into one file per step. Run them from inside this folder (see *How to run it*).
 
-The dataset and the trained model (`network_anomaly_detection_model.joblib`, over 100 MB) aren't committed. Run the notebook to recreate the model.
+The dataset and the trained model (`network_anomaly_detection_model.joblib`, over 100 MB) aren't committed. Run `training_model.py` to recreate the model.
 
 ---
 
@@ -110,9 +109,15 @@ df['attack_map'].value_counts()
 
 **Output (`value_counts()`):**
 
-```
-<my result>
-```
+| Class | Connections |
+|---|---:|
+| Normal | 77,207 |
+| DoS | 53,387 |
+| Probe | 14,077 |
+| Access | 3,738 |
+| Privilege escalation | 108 |
+
+**What I found when checking this:** three attack names in the data aren't matched by my lists: `httptunnel` (133 rows), `loadmodule` (11) and `xlock` (9). My lists spell them `http_tunnel`, `loadmdoule` and `xclock`, so these 153 attack connections were labelled **Normal**. The scores below come from this labelling. Next time I'd print every name that falls through to Normal and check it.
 
 The classes are **very imbalanced**: Normal and DoS make up most of the data, and privilege escalation has very few examples. This affects the metric choice in step 6.
 
@@ -246,10 +251,8 @@ conda activate ai
 pip install pandas numpy scikit-learn joblib jupyterlab
 ```
 
-1. Download [KDD_dataset.zip](https://cdn.services-k8s.prod.aws.htb.systems/content/modules/292/KDD_dataset.zip), unzip it and place `KDD+.txt` next to the notebook.
-2. Run `jupyter lab`, open `network.ipynb`, and choose *Kernel -> Restart Kernel and Run All Cells*.
-
-**Or run the Python modules** from inside this folder:
+1. Download [KDD_dataset.zip](https://cdn.services-k8s.prod.aws.htb.systems/content/modules/292/KDD_dataset.zip), unzip it and place `KDD+.txt` in this folder.
+2. Run the Python modules from inside this folder:
 
 ```bash
 python training_model.py      # trains, evaluates, saves network_anomaly_detection_model.joblib
@@ -269,5 +272,5 @@ python upload_model.py network_anomaly_detection_model.joblib http://<TARGET_IP>
 
 ## Acknowledgements
 
-- Hack The Box Academy, *Applications of AI in InfoSec* module, for the learning path
+- HTB Academy, *Applications of AI in InfoSec* module, for the learning path
 - Canadian Institute for Cybersecurity, University of New Brunswick — NSL-KDD dataset

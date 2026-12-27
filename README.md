@@ -27,7 +27,7 @@ By the end of the path, I aim to be able to:
 
 - [x] Fundamentals of AI
 - [x] Applications of AI in InfoSec
-- [ ] Introduction to Red Teaming AI
+- [x] Introduction to Red Teaming AI
 - [ ] Prompt Injection Attacks
 - [ ] LLM Output Attacks
 - [ ] AI Data Attacks
@@ -78,6 +78,12 @@ A control is a way to reduce a risk. SAIF links each control to the risks it cov
 | [Network anomaly detection](Applications%20of%20AI%20in%20Infosec/network/README.md) | I used a Random Forest to spot attacks in network connections | Applications of AI in InfoSec |
 | [Malware classification](Applications%20of%20AI%20in%20Infosec/malware/README.md) | I used ResNet50 to identify malware families from images | Applications of AI in InfoSec |
 | [Sentiment analysis](Applications%20of%20AI%20in%20Infosec/skills-assessment/README.md) | I used TF-IDF and LinearSVC to classify movie reviews (skills assessment) | Applications of AI in InfoSec |
+| [Input manipulation](Introduction%20to%20Red%20Teaming%20AI/input-manipulation/README.md) | I got a spam message past a classifier by adding ordinary text | Introduction to Red Teaming AI |
+| [Data poisoning](Introduction%20to%20Red%20Teaming%20AI/data-poisoning/README.md) | I cut a classifier's accuracy from 97.2% to 4.6% by flipping labels | Introduction to Red Teaming AI |
+| [Model theft](Introduction%20to%20Red%20Teaming%20AI/model-theft/README.md) | I downloaded a model from a web application that didn't protect it | Introduction to Red Teaming AI |
+| [Text generation](Introduction%20to%20Red%20Teaming%20AI/text-generation/README.md) | I used a reframed prompt to make a language model say a chosen phrase | Introduction to Red Teaming AI |
+| [Image captioning](Introduction%20to%20Red%20Teaming%20AI/image-caption/README.md) | I got a model to repeat text placed inside an image | Introduction to Red Teaming AI |
+| [Backdoor (skills assessment)](Introduction%20to%20Red%20Teaming%20AI/skills-assessment/README.md) | I planted a hidden trigger phrase in a spam classifier through its training data | Introduction to Red Teaming AI |
 
 ## Tools I use
 
