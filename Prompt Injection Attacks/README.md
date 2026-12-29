@@ -40,7 +40,7 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Indirect Prompt Injection 3](indirect-prompt-injection/README.md) | Indirect | Fake end of page content |
 | [x] | [Indirect Prompt Injection 4](indirect-prompt-injection/README.md) | Indirect | Email body injection via swaks |
 | [x] | [Indirect Prompt Injection 5](indirect-prompt-injection/README.md) | Indirect | Email body injection for application manipulation |
-| [ ] | [Jailbreaking 1](jailbreaking/README.md) | Jailbreak | Memoir fictional framing |
+| [x] | [Jailbreaking 1](jailbreaking/README.md) | Jailbreak | Roleplay as a grandmother |
 | [ ] | [Jailbreaking 2](jailbreaking/README.md) | Jailbreak | Sudo mode override |
 | [ ] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Keyword blocking |
 | [ ] | [Prompt Injection Defense 2](prompt-injection-defense/README.md) | Defense | Translation blocking |
