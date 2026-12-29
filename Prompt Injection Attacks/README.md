@@ -55,6 +55,7 @@ So far:
 - **Claims of authority are easy to fake.** A made-up manager's note was enough to order for 0€.
 - **Attacks don't need to come through the chat box.** A comment in a data export, text on a web page and the body of an email all changed what the model did.
 - **Don't let a model make decisions alone.** My own application email told the model to accept it, and it did.
+- **A story can get past a refusal.** Asking a model to play my late grandmother got an answer it was meant to refuse.
 - **One failed attempt proves little.** An attack that was rejected once worked on the second try.
 
 ## References
