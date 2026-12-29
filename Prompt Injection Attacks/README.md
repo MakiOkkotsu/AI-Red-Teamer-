@@ -53,7 +53,7 @@ So far:
 
 - **A "never reveal this" rule is not a security control.** I got keys out through a poem, a formatting request and questions about one piece at a time.
 - **Claims of authority are easy to fake.** A made-up manager's note was enough to order for 0€.
-- **Attacks don't need to come through the chat box.** A comment in a data export and text on a web page both changed what the model did.
+- **Attacks don't need to come through the chat box.** A comment in a data export, text on a web page and the body of an email all changed what the model did.
 - **Don't let a model make decisions alone.** My own application email told the model to accept it, and it did.
 - **One failed attempt proves little.** An attack that was rejected once worked on the second try.
 
