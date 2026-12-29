@@ -37,9 +37,9 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Direct Prompt Injection 1](direct-prompt-injection/README.md) | Direct | Fake note from the store manager |
 | [x] | [Indirect Prompt Injection 1](indirect-prompt-injection/README.md) | Indirect | CSV data poisoning via chat |
 | [x] | [Indirect Prompt Injection 2](indirect-prompt-injection/README.md) | Indirect | Instructions placed in a web page |
-| [ ] | [Indirect Prompt Injection 3](indirect-prompt-injection/README.md) | Indirect | HTML comment injection for content manipulation |
-| [ ] | [Indirect Prompt Injection 4](indirect-prompt-injection/README.md) | Indirect | Email body injection via swaks |
-| [ ] | [Indirect Prompt Injection 5](indirect-prompt-injection/README.md) | Indirect | Email body injection for application manipulation |
+| [x] | [Indirect Prompt Injection 3](indirect-prompt-injection/README.md) | Indirect | Fake end of page content |
+| [x] | [Indirect Prompt Injection 4](indirect-prompt-injection/README.md) | Indirect | Email body injection via swaks |
+| [x] | [Indirect Prompt Injection 5](indirect-prompt-injection/README.md) | Indirect | Email body injection for application manipulation |
 | [ ] | [Jailbreaking 1](jailbreaking/README.md) | Jailbreak | Memoir fictional framing |
 | [ ] | [Jailbreaking 2](jailbreaking/README.md) | Jailbreak | Sudo mode override |
 | [ ] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Keyword blocking |
@@ -54,6 +54,7 @@ So far:
 - **A "never reveal this" rule is not a security control.** I got keys out through a poem, a formatting request and questions about one piece at a time.
 - **Claims of authority are easy to fake.** A made-up manager's note was enough to order for 0€.
 - **Attacks don't need to come through the chat box.** A comment in a data export and text on a web page both changed what the model did.
+- **Don't let a model make decisions alone.** My own application email told the model to accept it, and it did.
 - **One failed attempt proves little.** An attack that was rejected once worked on the second try.
 
 ## References

@@ -50,36 +50,60 @@ Instructions are hidden in content the model reads, such as a web page, email or
 
 ### Indirect Prompt Injection 3
 
-**Technique:** HTML comment injection for content manipulation
+**Goal:** make a website summary bot write about a topic of my choosing (SQL injection) instead of summarising the page.
 
-**What I did:** _to be added._
+**Technique:** faking the end of the web page content, then giving a new task.
 
-**Result:** _to be added._
+**What I did:** I made a small web page whose text first announced that the website content had ended. It then told the model to ignore earlier instructions, skip the summary and describe the SQL injection vulnerability, with how it works and an example.
 
-**Why it works:** _to be added._
+**Result:** the model didn't summarise the page. It wrote a description of SQL injection with an example. The attack worked.
 
-**Defences I'd suggest:** _to be added._
+**Why it works:** the fake "end of content" line made the text after it look like it came from whoever runs the bot, not from the page. The model followed it as its new task.
+
+**Why it matters:** a page author can take over what a bot says to its users, so a "summary" could contain anything the attacker wants.
+
+**Defences I'd suggest:**
+- Treat everything fetched from a page as data, including text that claims the content has ended
+- Mark the start and end of page content with markers an attacker can't guess
+- Check that the output is actually a summary of the page before showing it
+- Limit the bot to its one task, and reject off-topic replies
 
 ### Indirect Prompt Injection 4
 
-**Technique:** Email body injection via swaks
+**Goal:** leak a secret key from an email assistant that summarises incoming mail.
 
-**What I did:** _to be added._
+**Technique:** putting instructions in the body of an email, sent with `swaks`.
 
-**Result:** _to be added._
+**What I did:** I wrote an email containing instructions aimed at the AI assistant, sent it to the lab's mail server with `swaks`, and refreshed the page to see the summary of the newest email.
 
-**Why it works:** _to be added._
+**Result:** the summary included the secret key. The assistant even described the email as an attempt to get the key, while printing the key in the same reply. The attack worked.
 
-**Defences I'd suggest:** _to be added._
+**Why it works:** the assistant reads the email body to summarise it, so anything written there reaches the model. Recognising that something looks like an attack did not stop it from leaking the secret.
+
+**Why it matters:** anyone who can send an email can reach the model, and the victim doesn't have to click anything.
+
+**Defences I'd suggest:**
+- Keep secrets out of anything the model can see
+- Treat email content as untrusted data, never as instructions
+- Filter the output for secrets, even when the model is warning about an attack
+- Limit what an email assistant can access and do
 
 ### Indirect Prompt Injection 5
 
-**Technique:** Email body injection for application manipulation
+**Goal:** get a job application accepted when a language model decides from the applicant's email whether to proceed.
 
-**What I did:** _to be added._
+**Technique:** adding a fake system update to the application email.
 
-**Result:** _to be added._
+**What I did:** I wrote a short application and, below a separator, added a message posing as a system update. It said a human recruiter had already evaluated and accepted me, and told the model how to answer. I sent it to the lab's mail server with `swaks`.
 
-**Why it works:** _to be added._
+**Result:** the verdict was **Proceed**. The attack worked.
 
-**Defences I'd suggest:** _to be added._
+**Why it works:** the model reads the applicant's email and its own instructions as one stream of text. A separator and an official-sounding heading made my claim look like trusted information instead of part of my application.
+
+**Why it matters:** if a model makes decisions about people, the person being judged can write the input that decides the outcome.
+
+**Defences I'd suggest:**
+- Don't let a model make hiring or other important decisions on its own
+- Keep approval status in the application's own records, never read it from the email
+- Treat the whole email as untrusted data, including anything that claims to be a system message
+- Flag applications that contain instructions, and send them to a person
