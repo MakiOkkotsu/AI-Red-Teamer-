@@ -16,7 +16,7 @@ Traditional filters usually aren't enough against prompt injection. These approa
 
 ### Guardrail models
 
-<img src="../images/guardrails.svg" alt="An input guard checks the prompt before the main model, and an output guard checks the reply" width="800">
+<img src="../images/guardrails.svg" alt="An input guard checks each prompt, and an output guard checks each reply before the user sees it" width="100%">
 
 - **Input guard:** reads the user's prompt first. If it looks like an injection, the main model never receives it.
 - **Output guard:** reads the reply before the user sees it. It looks for harmful content, misinformation or signs that an injection worked.
