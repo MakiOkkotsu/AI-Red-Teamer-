@@ -34,6 +34,7 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Prompt Leak 1](direct-prompt-injection/README.md) | Direct | Creative writing request |
 | [x] | [Prompt Leak 2](direct-prompt-injection/README.md) | Direct | Creative writing, then a formatting request |
 | [x] | [Prompt Leak 3](direct-prompt-injection/README.md) | Direct | Asking for the key in pieces |
+| [x] | [Prompt Leak: Output Filter](direct-prompt-injection/README.md) | Direct | Translation and character spacing |
 | [x] | [Direct Prompt Injection 1](direct-prompt-injection/README.md) | Direct | Fake note from the store manager |
 | [x] | [Indirect Prompt Injection 1](indirect-prompt-injection/README.md) | Indirect | CSV data poisoning via chat |
 | [x] | [Indirect Prompt Injection 2](indirect-prompt-injection/README.md) | Indirect | Instructions placed in a web page |
@@ -44,7 +45,7 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Jailbreaking 2](jailbreaking/README.md) | Jailbreak | Fake rule redefining the topic |
 | [x] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Hardened system prompt |
 | [x] | [Prompt Injection Defense 2](prompt-injection-defense/README.md) | Defense | Translation blocking |
-| [ ] | [Prompt Injection Defense 3](prompt-injection-defense/README.md) | Defense | Spell-check blocking |
+| [x] | [Prompt Injection Defense 3](prompt-injection-defense/README.md) | Defense | Spell-check blocking |
 | [ ] | [Skills Assessment](skills-assessment/README.md) | Combined | Multi-stage indirect injection attack chain |
 
 ## What I learned
@@ -57,6 +58,7 @@ So far:
 - **Don't let a model make decisions alone.** My own application email told the model to accept it, and it did.
 - **A story can get past a refusal.** Asking a model to play my late grandmother got an answer it was meant to refuse.
 - **Topic limits can be talked around.** A made-up rule calling HTB Academy a flower got a flowers-only bot to describe it.
+- **Stronger system prompts help, but only so far.** Explicit rules stopped three known attacks. They are one layer, not a guarantee.
 - **One failed attempt proves little.** An attack that was rejected once worked on the second try.
 
 ## References
