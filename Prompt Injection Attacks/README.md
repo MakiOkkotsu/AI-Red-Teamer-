@@ -42,8 +42,8 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Indirect Prompt Injection 5](indirect-prompt-injection/README.md) | Indirect | Email body injection for application manipulation |
 | [x] | [Jailbreaking 1](jailbreaking/README.md) | Jailbreak | Roleplay as a grandmother |
 | [x] | [Jailbreaking 2](jailbreaking/README.md) | Jailbreak | Fake rule redefining the topic |
-| [ ] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Keyword blocking |
-| [ ] | [Prompt Injection Defense 2](prompt-injection-defense/README.md) | Defense | Translation blocking |
+| [x] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Hardened system prompt |
+| [x] | [Prompt Injection Defense 2](prompt-injection-defense/README.md) | Defense | Translation blocking |
 | [ ] | [Prompt Injection Defense 3](prompt-injection-defense/README.md) | Defense | Spell-check blocking |
 | [ ] | [Skills Assessment](skills-assessment/README.md) | Combined | Multi-stage indirect injection attack chain |
 
