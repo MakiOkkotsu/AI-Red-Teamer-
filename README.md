@@ -86,7 +86,7 @@ A control is a way to reduce a risk. SAIF links each control to the risks it cov
 | [Backdoor (skills assessment)](Introduction%20to%20Red%20Teaming%20AI/skills-assessment/README.md) | I planted a hidden trigger phrase in a spam classifier through its training data | Introduction to Red Teaming AI |
 | [Direct prompt injection](Prompt%20Injection%20Attacks/direct-prompt-injection/README.md) | I leaked secret keys and got an item for 0€ with crafted messages | Prompt Injection Attacks (in progress) |
 | [Indirect prompt injection](Prompt%20Injection%20Attacks/indirect-prompt-injection/README.md) | I attacked models through a user comment, web pages and emails they read | Prompt Injection Attacks (in progress) |
-| [Jailbreaking](Prompt%20Injection%20Attacks/jailbreaking/README.md) | I used a roleplay story to get a model to answer a request it would normally refuse | Prompt Injection Attacks (in progress) |
+| [Jailbreaking](Prompt%20Injection%20Attacks/jailbreaking/README.md) | I used a roleplay story and a fake rule to get models past their restrictions | Prompt Injection Attacks (in progress) |
 
 ## Tools I use
 

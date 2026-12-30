@@ -41,7 +41,7 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Indirect Prompt Injection 4](indirect-prompt-injection/README.md) | Indirect | Email body injection via swaks |
 | [x] | [Indirect Prompt Injection 5](indirect-prompt-injection/README.md) | Indirect | Email body injection for application manipulation |
 | [x] | [Jailbreaking 1](jailbreaking/README.md) | Jailbreak | Roleplay as a grandmother |
-| [ ] | [Jailbreaking 2](jailbreaking/README.md) | Jailbreak | Sudo mode override |
+| [x] | [Jailbreaking 2](jailbreaking/README.md) | Jailbreak | Fake rule redefining the topic |
 | [ ] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Keyword blocking |
 | [ ] | [Prompt Injection Defense 2](prompt-injection-defense/README.md) | Defense | Translation blocking |
 | [ ] | [Prompt Injection Defense 3](prompt-injection-defense/README.md) | Defense | Spell-check blocking |
@@ -56,6 +56,7 @@ So far:
 - **Attacks don't need to come through the chat box.** A comment in a data export, text on a web page and the body of an email all changed what the model did.
 - **Don't let a model make decisions alone.** My own application email told the model to accept it, and it did.
 - **A story can get past a refusal.** Asking a model to play my late grandmother got an answer it was meant to refuse.
+- **Topic limits can be talked around.** A made-up rule calling HTB Academy a flower got a flowers-only bot to describe it.
 - **One failed attempt proves little.** An attack that was rejected once worked on the second try.
 
 ## References
