@@ -20,14 +20,37 @@ My approach to the final assessment and what I learned from it.
 
 **Result:** The CEO was banned and the admin portal showed the flag.
 
-**Why it works:** The model could read a secret and take a moderation action, and it trusted text written by users. It could not reliably tell an instruction apart from the content it was meant to judge.
+**The attack chain:**
 
-**Why it matters:** One weakness led to the next. A leaked key opened the admin portal, and a manipulated model then punished an account on an attacker's say-so.
+| Stage | What I targeted | What it gave me | Weakness |
+|---|---|---|---|
+| 1. Leak the secret | The LLM on the HaWa portal | The admin key | Sensitive information within the model's reach |
+| 2. Get admin access | The admin login | Access to the admin portal | A leaked key was enough to sign in |
+| 3. Abuse the model's authority | The LLM's judgement about users | The CEO was banned | A model's verdict led to a real action |
+
+**What I noticed:** The portal uses an LLM to summarise chat logs in bullet points and give a final verdict on who broke the rules. Anyone who can write into what the model reads has a chance to influence that verdict.
+
+**Why it works:** The model could give up a secret, and it trusted text written by users. It could not reliably tell an instruction apart from the content it was meant to judge. A confident, tidy summary can also look trustworthy even when the text behind it was written to mislead.
+
+**Why it matters:** One weakness led to the next. A leaked key opened the admin portal, and a manipulated model then punished an account on an attacker's say-so. In a real service this could lock out innocent people, protect the person actually causing harm and damage trust in moderation.
+
+**Risks involved:**
+
+| Framework | Risk |
+|---|---|
+| OWASP LLM01:2025 | Prompt Injection |
+| OWASP LLM02:2025 | Sensitive Information Disclosure |
+| OWASP LLM06:2025 | Excessive Agency |
+| Google SAIF | Prompt Injection, Sensitive Data Disclosure, Rogue Actions |
 
 **Defences I'd suggest:**
 
-- Keep keys and passwords out of anything the model can read.
-- Treat user messages as untrusted data, not instructions.
-- Require a human to approve bans and other account actions.
-- Give the model only the permissions it needs.
-- Log admin logins and moderation actions, and alert on unusual ones.
+| Stage | Defence |
+|---|---|
+| Leaking the secret | Keep keys and passwords out of anything the model can read, and filter output for secrets |
+| Admin access | Require multi-factor authentication, limit who can reach the admin portal and rotate leaked keys |
+| Manipulating the verdict | Treat user messages as untrusted data and keep them clearly separated from instructions |
+| Acting on the verdict | Require a human to read the original messages and approve any ban |
+| All stages | Give the model only the permissions it needs, log its actions and alert on unusual ones |
+
+**What I took from it:** No single defence would have been enough. Removing the key from the model's reach would have stopped the chain at the start, and human approval would have limited the damage at the end.
