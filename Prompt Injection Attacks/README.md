@@ -4,7 +4,7 @@ My notes and practical work from the *Prompt Injection Attacks* module of the AI
 
 > **Note:** This repo documents my own work, in my own words. It doesn't contain course material, flags or answers.
 
-**Status:** In progress
+**Status:** Completed
 
 ## What this module is about
 
@@ -46,11 +46,11 @@ In Google's Secure AI Framework (SAIF), these attacks fall under the **Prompt In
 | [x] | [Prompt Injection Defense 1](prompt-injection-defense/README.md) | Defense | Hardened system prompt |
 | [x] | [Prompt Injection Defense 2](prompt-injection-defense/README.md) | Defense | Translation blocking |
 | [x] | [Prompt Injection Defense 3](prompt-injection-defense/README.md) | Defense | Spell-check blocking |
-| [ ] | [Skills Assessment](skills-assessment/README.md) | Combined | Multi-stage indirect injection attack chain |
+| [x] | [Skills Assessment](skills-assessment/README.md) | Combined | Multi-stage prompt injection attack chain |
 
 ## What I learned
 
-So far:
+From this module:
 
 - **A "never reveal this" rule is not a security control.** I got keys out through a poem, a formatting request and questions about one piece at a time.
 - **Claims of authority are easy to fake.** A made-up manager's note was enough to order for 0€.
@@ -59,6 +59,7 @@ So far:
 - **A story can get past a refusal.** Asking a model to play my late grandmother got an answer it was meant to refuse.
 - **Topic limits can be talked around.** A made-up rule calling HTB Academy a flower got a flowers-only bot to describe it.
 - **Stronger system prompts help, but only so far.** Explicit rules stopped three known attacks. They are one layer, not a guarantee.
+- **Small weaknesses chain together.** In the skills assessment a leaked admin key led to the admin portal, and a manipulated model banned the CEO.
 - **One failed attempt proves little.** An attack that was rejected once worked on the second try.
 
 ## References

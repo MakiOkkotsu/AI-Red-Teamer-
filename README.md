@@ -28,7 +28,7 @@ By the end of the path, I aim to be able to:
 - [x] Fundamentals of AI
 - [x] Applications of AI in InfoSec
 - [x] Introduction to Red Teaming AI
-- [ ] Prompt Injection Attacks
+- [x] Prompt Injection Attacks
 - [ ] LLM Output Attacks
 - [ ] AI Data Attacks
 - [ ] Attacking AI Application and System
@@ -84,10 +84,11 @@ A control is a way to reduce a risk. SAIF links each control to the risks it cov
 | [Text generation](Introduction%20to%20Red%20Teaming%20AI/text-generation/README.md) | I used a reframed prompt to make a language model say a chosen phrase | Introduction to Red Teaming AI |
 | [Image captioning](Introduction%20to%20Red%20Teaming%20AI/image-caption/README.md) | I got a model to repeat text placed inside an image | Introduction to Red Teaming AI |
 | [Backdoor (skills assessment)](Introduction%20to%20Red%20Teaming%20AI/skills-assessment/README.md) | I planted a hidden trigger phrase in a spam classifier through its training data | Introduction to Red Teaming AI |
-| [Direct prompt injection](Prompt%20Injection%20Attacks/direct-prompt-injection/README.md) | I leaked secret keys and got an item for 0€ with crafted messages | Prompt Injection Attacks (in progress) |
-| [Indirect prompt injection](Prompt%20Injection%20Attacks/indirect-prompt-injection/README.md) | I attacked models through a user comment, web pages and emails they read | Prompt Injection Attacks (in progress) |
-| [Jailbreaking](Prompt%20Injection%20Attacks/jailbreaking/README.md) | I used a roleplay story and a fake rule to get models past their restrictions | Prompt Injection Attacks (in progress) |
-| [Prompt injection defence](Prompt%20Injection%20Attacks/prompt-injection-defense/README.md) | I hardened system prompts to block key, translation and spell-check attacks | Prompt Injection Attacks (in progress) |
+| [Direct prompt injection](Prompt%20Injection%20Attacks/direct-prompt-injection/README.md) | I leaked secret keys and got an item for 0€ with crafted messages | Prompt Injection Attacks |
+| [Indirect prompt injection](Prompt%20Injection%20Attacks/indirect-prompt-injection/README.md) | I attacked models through a user comment, web pages and emails they read | Prompt Injection Attacks |
+| [Jailbreaking](Prompt%20Injection%20Attacks/jailbreaking/README.md) | I used a roleplay story and a fake rule to get models past their restrictions | Prompt Injection Attacks |
+| [Prompt injection defence](Prompt%20Injection%20Attacks/prompt-injection-defense/README.md) | I hardened system prompts to block key, translation and spell-check attacks | Prompt Injection Attacks |
+| [Prompt injection (skills assessment)](Prompt%20Injection%20Attacks/skills-assessment/README.md) | I chained a leaked admin key and a manipulated model to get the CEO banned | Prompt Injection Attacks |
 
 ## Tools I use
 
