@@ -89,6 +89,7 @@ A control is a way to reduce a risk. SAIF links each control to the risks it cov
 | [Jailbreaking](Prompt%20Injection%20Attacks/jailbreaking/README.md) | I used a roleplay story and a fake rule to get models past their restrictions | Prompt Injection Attacks |
 | [Prompt injection defence](Prompt%20Injection%20Attacks/prompt-injection-defense/README.md) | I hardened system prompts to block key, translation and spell-check attacks | Prompt Injection Attacks |
 | [Prompt injection (skills assessment)](Prompt%20Injection%20Attacks/skills-assessment/README.md) | I chained a leaked admin key and a manipulated model to get the CEO banned | Prompt Injection Attacks |
+| [Cross-site scripting](LLM%20Output%20Attacks/xss/README.md) | I stole an administrator's cookie through a chatbot's unencoded output | LLM Output Attacks (in progress) |
 
 ## Tools I use
 
